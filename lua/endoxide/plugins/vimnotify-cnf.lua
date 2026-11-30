@@ -1,6 +1,6 @@
 return {
     "rcarriga/nvim-notify", -- Latex
-    enabled = true,
+    enabled = false,
     config = function()
         local notify = require("notify")
         local config = {
